@@ -1,0 +1,20 @@
+# 실행하면 생기는 것 (개인 설정·캐시)
+config.json
+cache/
+
+# 빌드 결과물 (깃허브에는 Releases로 올림)
+build/
+dist/
+*.spec
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 편집기·OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
